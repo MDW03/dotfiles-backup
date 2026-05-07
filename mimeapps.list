@@ -1,0 +1,18 @@
+[Added Associations]
+text/plain=zeditor-2.desktop;zeditor.desktop;
+
+[Default Applications]
+application/json=dev.zed.Zed.desktop
+application/jsonc=dev.zed.Zed.desktop
+application/x-yaml=dev.zed.Zed.desktop
+text/conf=dev.zed.Zed.desktop
+text/html=firefox.desktop
+text/jsonc=dev.zed.Zed.desktop
+text/plain=zeditor-2.desktop;
+text/x-config=dev.zed.Zed.desktop
+text/x-csrc=dev.zed.Zed.desktop
+x-scheme-handler/about=firefox.desktop
+x-scheme-handler/discord=equibop.desktop
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
+x-scheme-handler/unknown=firefox.desktop
